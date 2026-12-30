@@ -1,6 +1,6 @@
 ---
 title: "Smartphone Addiction Risk Predictor"
-description: "Coming Soon!"
+description: "An end-to-end machine learning classification application to predict smartphone addiction risk from device usage and behavioral data."
 categories: [AI, Python, Machine Learning, ]
 date: 2025-08-01
 image: project-thumbnail.png
@@ -8,7 +8,10 @@ image: project-thumbnail.png
 
 ## Overview
 
-An end-to-end machine learning classification application to predict smartphone addiction risk from device usage and behavioral data.
+Conducted exploratory data analysis, data preprocessing, feature engineering, and model development using Python and scikit-learn.
+Developed and evaluated classification models and investigated model performance using accuracy, precision, recall, F1-score, and cross-validation.
+Built and deployed an interactive Streamlit web application that allows users to input their smartphone usage patterns and receive a predicted risk classification.
+Communicated technical findings and presented the final project to my cohort.
 
 ## Tech Stack
 
