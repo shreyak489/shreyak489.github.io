@@ -5,19 +5,19 @@ title: "About Me"
 ![](headshot.jpg){width=200px style="border-radius: 50%; float: left; margin-right: 2rem; margin-bottom: 1rem;"}
 
 
-Hi, I’m Shreya Kuthpadi, a student at Rutgers University double majoring in Computer Science and Mathematics. I’m really interested in how data, math, and technology come together to solve real-world problems, especially in areas like artificial intelligence and fintech.
+Hi, I’m Shreya Kuthpadi, a sophomore at Rutgers University pursuing a double major in Computer Science and Mathematics. I’m particularly interested in artificial intelligence and its applications in solving complex, real-world problems, especially at the intersection of data, mathematics, and technology.
 
-I’m naturally drawn to quantitative and data-driven work, where I can use mathematical thinking and programming to understand patterns, analyze problems, and make informed decisions. At the same time, I’m still exploring different paths within this space, including data science, analytics, and other tech-focused roles, and I’m excited to keep learning what fits best.
+I’m drawn to understanding how intelligent systems work, how they can be made more transparent and reliable, and how data-driven approaches can be used to improve decision-making. My interests also extend to quantitative analysis and fintech, where I enjoy the application of mathematical reasoning, programming, and analytical thinking to identify patterns and solve complex problems.
 
-Through my coursework and personal work, I’ve started to build a stronger foundation in both theoretical and applied concepts, and I enjoy the process of working through complex problems and figuring things out step by step.
+Through my coursework and personal projects, I’ve been building a foundation in computer science and mathematics while exploring areas such as machine learning and explainable AI. I enjoy tackling challenging problems, learning new concepts, and understanding the reasoning behind the technologies we use.
 
-I’m currently looking for internships and research opportunities where I can continue developing my skills, explore new ideas, and collaborate on projects that have real impact.
+I’m always looking for opportunities to grow through research, internships, and collaborative projects. I hope to continue exploring the possibilities of AI and quantitative technologies while developing solutions that have meaningful real-world applications.
 
 ## Relevant Coursework
 
-Some of the courses that have shaped my academic interests so far include Discrete Structures I, Data Structures, Differential Equations, and Linear Algebra. 
+Some of the courses that have shaped my academic interests include Discrete Structures I and II, Data Structures, Computer Architecture, Differential Equations, Mathematical Reasoning, and Introduction to Artificial Intelligence.
 
-These classes have given me a strong foundation in both computational thinking and mathematical reasoning. I’ve especially enjoyed seeing how concepts from linear algebra and discrete math connect to areas like algorithms, data analysis, and more advanced topics I’m excited to explore in the future.
+Together, these courses have strengthened my foundation in computational thinking, mathematical reasoning, and problem-solving. I've particularly enjoyed exploring how mathematical concepts translate into computational applications, from algorithms and data structures to machine learning and artificial intelligence. I'm looking forward to building on this foundation through more advanced coursework in areas such as linear algebra, algorithms, and data science.
 
 <div style="clear: both;"></div>
 
