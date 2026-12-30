@@ -9,7 +9,7 @@
 <link>https://shreyak489.github.io/blog.html</link>
 <atom:link href="https://shreyak489.github.io/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.9.38</generator>
+<generator>quarto-1.11.10</generator>
 <lastBuildDate>Wed, 18 Jun 2025 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Logistic Regression</title>
@@ -112,7 +112,7 @@
   <category>Statistics</category>
   <guid>https://shreyak489.github.io/posts/multiple-linear-regression/</guid>
   <pubDate>Sun, 01 Jun 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://shreyak489.github.io/posts/multiple-linear-regression/thumbnailmlr.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://shreyak489.github.io/posts/multiple-linear-regression/thumbnailmlr.jpg" medium="image" type="image/jpeg" height="85" width="144"/>
 </item>
 </channel>
 </rss>
